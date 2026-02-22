@@ -200,3 +200,6 @@ This project is released under the [MIT License](LICENSE).
 ## Author
 
 Created by Dr Amit Dua. Contributions and issues welcome.
+## 📊 Analysis Results
+![Protocol Distribution](my_finished_charts/protocol_distribution.png)
+![Traffic Timeline](my_finished_charts/traffic_timeline.png)
